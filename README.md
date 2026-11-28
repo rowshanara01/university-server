@@ -30,7 +30,7 @@ A modern, responsive frontend for a **multivendor e-commerce platform**, where m
 - [Node.js](https://nodejs.org/) (v18 or later)
 - npm or yarn
 
-### Installation ##
+#### Installation ####
 
 ```bash
 ### Clone the repository
