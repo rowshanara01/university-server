@@ -51,7 +51,7 @@ Create a `.env` file in the project root and add:
 NEXT_PUBLIC_API_URL=http://localhost:8000/api
 ```
 
-### Run the Development Server ####
+#### Run the Development Server ####
 
 ```bash
 npm run dev
