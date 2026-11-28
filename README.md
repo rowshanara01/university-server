@@ -39,7 +39,7 @@ git clone https://github.com/rowshanara01/vendor-ecom-frontend-.git
 #### Go to the project folder ####
 cd vendor-ecom-frontend-
 
-# Install dependencies
+#### Install dependencies
 npm install
 ```
 
