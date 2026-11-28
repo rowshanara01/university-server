@@ -43,7 +43,7 @@ cd vendor-ecom-frontend-
 npm install
 ```
 
-### Environment Variables
+#### Environment Variables
 
 Create a `.env` file in the project root and add:
 
